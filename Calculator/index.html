@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <table border="1" id="tableData">
+    <tr>
+      <td colspan="4">
+        <input style="height: 100%; width: 98%; border: none;" type="text" id="inputBox" value="0">
+      </td>
+    </tr>
+    <tr>
+      <td onclick="opp(1)">1</td>
+      <td onclick="opp(2)">2</td>
+      <td onclick="opp(3)">3</td>
+      <td class="opp" onclick="opp('+')">+</td>
+    </tr>
+    <tr>
+      <td onclick="opp(4)">4</td>
+      <td onclick="opp(5)">5</td>
+      <td onclick="opp(6)">6</td>
+      <td class="opp" onclick="opp('-')">-</td>
+    </tr>
+    <tr>
+      <td onclick="opp(7)">7</td>
+      <td onclick="opp(8)">8</td>
+      <td onclick="opp(9)">9</td>
+      <td class="opp" onclick="opp('*')">x</td>
+    </tr>
+    <tr>
+      <td onclick="opp(0)">0</td>
+      <td onclick="opp('.')">.</td>
+      <td class="clears" style="width: 50px;" onclick="clears()">AC</td>
+      <td class="opp" onclick="opp('/')">/</td>
+    <tr>
+    <td class="opp" colspan="4" onclick="equal()">=</td>
+  </table>
+  <script src="index.js"></script>
+</body>
+</html>
